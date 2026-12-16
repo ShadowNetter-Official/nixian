@@ -1,0 +1,13 @@
+install package:
+
+nix profile add nixpkgs#<package name>
+
+remove package:
+
+nix profile remove <package name>
+
+list installed packages:
+
+nix profile list
+
+

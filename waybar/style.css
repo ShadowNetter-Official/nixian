@@ -1,0 +1,35 @@
+@define-color main-bg-color #1e1e2e;
+@define-color highlight-bg-color #45475a;
+@define-color main-text #cdd6f4;
+@define-color highlight-text #89b4fa;
+
+* {
+	font-family: "JetBrainsMono Nerd Font";
+	font-size: 16px;
+	border: none;
+}
+
+window#waybar {
+	background: @main-bg-color;
+	color: @main-text;
+}
+
+#workspaces button {
+	background: @main-bg-color;
+	color: @main-text;
+	border-radius: 0;
+}
+
+#workspaces button.active {
+	background: @highlight-bg-color;
+	color: @highlight-text;
+	border-bottom: 3px solid @highlight-text;
+}
+
+.modules-left {
+	margin-left: 10px;
+}
+
+.modules-right {
+	margin-right: 10px;
+}

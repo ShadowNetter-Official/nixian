@@ -1,0 +1,46 @@
+[general]
+directory = "/home/debian/wallpapers/"
+recursive = false
+list = ""
+backend = "awww"
+
+[window]
+preview = false
+close_on_focus_loss = true
+close_on_apply = true
+position = "center"
+background = "none"
+margin = 34
+edge_margin = 24
+radius = 40
+
+[input]
+mouse = true
+
+[animation]
+navigation_ms = 410
+zoom_percent = 0
+
+[grid]
+columns = 5
+spacing = 16
+radius = 20
+border_width = 3
+visible_rows = 1
+carousel = true
+edge = "fade"
+sort = "name"
+
+[thumbnail]
+width = "300"
+height = "169"
+
+[colors]
+tile = "#ffffff"
+border = "#ffffff"
+
+[hooks]
+on_apply = [
+	"echo wallpaper applied"
+]
+
