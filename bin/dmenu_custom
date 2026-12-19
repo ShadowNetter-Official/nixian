@@ -1,0 +1,23 @@
+#!/bin/bash
+
+dmenu_command="dmenu-wl_run"
+
+height=20
+font="JetBrainsMono Nerd Font:size=22"
+prompt=""
+
+default_background="#000000"
+selected_background="#101010"
+default_foreground="#AAAAAA"
+selected_foreground="#FFFFFF"
+
+$dmenu_command \
+    -p "$prompt" \
+    -h "$height" \
+    -b \
+    -i \
+    -fn "$font" \
+    -nb "$default_background" \
+    -sb "$selected_background" \
+    -nf "$default_foreground" \
+    -sf "$selected_foreground"
