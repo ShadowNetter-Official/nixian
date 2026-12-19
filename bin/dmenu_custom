@@ -5,10 +5,10 @@ dmenu_command="dmenu-wl_run"
 font="JetBrainsMono Nerd Font:size=22"
 prompt=""
 
-default_background="#000000"
-selected_background="#101010"
-default_foreground="#AAAAAA"
-selected_foreground="#FFFFFF"
+default_background=""
+selected_background=""
+default_foreground=""
+selected_foreground=""
 
 $dmenu_command \
     -p "$prompt" \
