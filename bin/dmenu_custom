@@ -2,7 +2,6 @@
 
 dmenu_command="dmenu-wl_run"
 
-height=20
 font="JetBrainsMono Nerd Font:size=22"
 prompt=""
 
@@ -13,7 +12,6 @@ selected_foreground="#FFFFFF"
 
 $dmenu_command \
     -p "$prompt" \
-    -h "$height" \
     -b \
     -i \
     -fn "$font" \
