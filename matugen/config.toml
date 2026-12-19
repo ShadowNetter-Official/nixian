@@ -1,0 +1,24 @@
+[config]
+
+version_check = false
+
+caching = false
+
+expr_prefix = "{{"
+expr_postfix = "}}"
+
+contrast = 1.0
+
+# 0-4 where 0 is most dominant and 4 is least
+source_color_index = 0
+
+[config.wallpaper]
+
+set = false
+command = "echo"
+
+[templates.shell]
+
+type = "SchemeVibrant"
+input_path = "templates/shell.sh"
+output_path = "output/shell.sh"
