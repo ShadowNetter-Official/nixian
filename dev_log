@@ -52,12 +52,14 @@ updated .profile, .bashrc, .bash_logout
 
 todo:
 
+make matugen templates
+integrate matugen into dmenu_custom
+integrate dmenu_custom to j4-dmenu-desktop
+install matugen
+create theme syncing script: dmenu, kitty, waybar, matuwall
+replace fuzzel with j4-dmenu-desktop
+
 test floating window options on bare metal since vm is not working
-rice:
-	set up pywal:
-		pywal package
-		script to apply colors to:
-			waybar, kitty, fuzzel
 
 fix matuwall (change the colors, don't follow theme so keep it simple)
 ran out of space on the vm, fuck!!

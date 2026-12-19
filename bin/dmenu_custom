@@ -2,8 +2,12 @@
 
 dmenu_command="dmenu-wl_run"
 
+colors_source=""
+
 font="JetBrainsMono Nerd Font:size=22"
 prompt=""
+
+source "$colors_source"
 
 default_background=""
 selected_background=""

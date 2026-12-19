@@ -1,5 +1,5 @@
 [general]
-directory = "/home/debian/wallpapers/"
+directory = "$HOME/wallpapers/"
 recursive = false
 list = ""
 backend = "awww"
