@@ -9,8 +9,8 @@ expr_postfix = "}}"
 
 contrast = 1.0
 
-# 0-4 where 0 is most dominant and 4 is least
-source_color_index = 0
+# 1-4 where 1 is most dominant and 4 is least
+source_color_index = 1
 
 [config.wallpaper]
 
@@ -19,6 +19,10 @@ command = "echo"
 
 [templates.shell]
 
-type = "SchemeVibrant"
 input_path = "templates/shell.sh"
 output_path = "output/shell.sh"
+
+[templates.kitty]
+
+input_path = "templates/kitty.conf"
+outptu_path = "output/kitty.conf"

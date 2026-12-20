@@ -58,6 +58,7 @@ integrate dmenu_custom to j4-dmenu-desktop
 install matugen
 create theme syncing script: dmenu, kitty, waybar, matuwall
 replace fuzzel with j4-dmenu-desktop
+set up encrypted DNS
 
 test floating window options on bare metal since vm is not working
 
