@@ -17,10 +17,10 @@ source_color_index = 1
 set = false
 command = "echo"
 
-[templates.shell]
+[templates.dmenu]
 
-input_path = "templates/shell.sh"
-output_path = "output/shell.sh"
+input_path = "templates/dmenu.sh"
+output_path = "output/dmenu.sh"
 
 [templates.kitty]
 

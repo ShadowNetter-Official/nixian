@@ -2,7 +2,10 @@
 directory = "$HOME/wallpapers/"
 recursive = false
 list = ""
-backend = "awww"
+backend = "command"
+
+[backend.command]
+apply = "awww img {path} && echo {path} > $HOME/.config/theme_changer/current_wallpaper"
 
 [window]
 preview = false
@@ -12,7 +15,7 @@ position = "center"
 background = "none"
 margin = 34
 edge_margin = 24
-radius = 40
+radius = 0
 
 [input]
 mouse = true
@@ -23,8 +26,8 @@ zoom_percent = 0
 
 [grid]
 columns = 5
-spacing = 16
-radius = 20
+spacing = 5
+radius = 0
 border_width = 3
 visible_rows = 1
 carousel = true
@@ -32,8 +35,8 @@ edge = "fade"
 sort = "name"
 
 [thumbnail]
-width = "300"
-height = "169"
+width = "169"
+height = "300"
 
 [colors]
 tile = "#ffffff"

@@ -52,11 +52,14 @@ updated .profile, .bashrc, .bash_logout
 
 todo:
 
-make matugen templates
-integrate matugen into dmenu_custom
+configure kitty terminal + colors.conf
+configure waybar.css to use colors.css
+create matugen templates (waybar, dmenu, etc)
 integrate dmenu_custom to j4-dmenu-desktop
 install matugen
-create theme syncing script: dmenu, kitty, waybar, matuwall
+install gum
+set env variable dmenu_colors_source
+create theme syncing script with gum
 replace fuzzel with j4-dmenu-desktop
 set up encrypted DNS
 
