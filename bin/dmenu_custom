@@ -1,6 +1,6 @@
 #!/bin/bash
 
-dmenu_command="dmenu-wl_run"
+dmenu_command="$1"
 
 font="JetBrainsMono Nerd Font:size=22"
 prompt=""

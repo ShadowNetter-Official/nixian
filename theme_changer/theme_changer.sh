@@ -14,9 +14,9 @@ elif [ "$theme" = "wallpaper" ]; then
   export dmenu_colors_source="$HOME/.config/matugen/output/dmenu.sh"
   # todo niri
 else
-  cp "$theme_changer_path"/"$theme"/kitty.conf $HOME/.config/kitty/colors.conf
-  cp "$theme_changer_path"/"$theme"/waybar.css $HOME/.config/waybar/colors.css
-  export dmenu_colors_source="$theme_changer_path"/"$theme"/dmenu.sh
+  cp "$theme_changer_path"/themes/"$theme"/kitty.conf $HOME/.config/kitty/colors.conf
+  cp "$theme_changer_path"/themes/"$theme"/waybar.css $HOME/.config/waybar/colors.css
+  export dmenu_colors_source="$theme_changer_path"/themes/"$theme"/dmenu.sh
   # todo niri
 fi
 
