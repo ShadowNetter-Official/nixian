@@ -1,0 +1,24 @@
+#!/bin/bash
+
+theme_changer_path="$HOME/.config/theme_changer"
+theme=$(cat "$theme_changer_path"/current_theme)
+
+
+if [ "$theme" = "wallpaper" ]; then
+  matugen image $(cat "$theme_changer_path"/current_wallpaper)
+  cp $HOME/.config/matugen/output/kitty.conf $HOME/.config/kitty/colors.conf
+  cp $HOME/.config/matugen/output/waybar.css $HOME/.config/waybar/colors.css
+  cp $HOME/.config/matugen/output/dmenu.sh $theme_changer_path/dmenu/dmenu.sh
+  pkill waybar
+  nohup waybar > /dev/null 2>&1 &
+  cp $HOME/.config/matugen/output/niri.kdl $HOME/.config/niri/colors.kdl
+else
+  cp "$theme_changer_path"/themes/"$theme"/kitty.conf $HOME/.config/kitty/colors.conf
+  cp "$theme_changer_path"/themes/"$theme"/waybar.css $HOME/.config/waybar/colors.css
+  cp "$theme_changer_path"/themes/"$theme"/dmenu.sh "$theme_changer_path"/dmenu/dmenu.sh
+  pkill waybar
+  nohup waybar > /dev/null 2>&1 &
+  cp "$theme_changer_path"/themes/"$theme"/niri.kdl $HOME/.config/niri/colors.kdl
+fi
+
+echo "done"

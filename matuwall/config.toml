@@ -1,5 +1,5 @@
 [general]
-directory = "$HOME/wallpapers/"
+directory = "~/wallpapers/"
 recursive = false
 list = ""
 backend = "command"

@@ -1,0 +1,4 @@
+@define-color main-bg-color {{colors.surface.dark.hex}};
+@define-color highlight-bg-color {{colors.surface_container_highest.dark.hex}};
+@define-color main-text {{colors.on_surface.dark.hex}};
+@define-color highlight-text {{colors.primary.dark.hex}};

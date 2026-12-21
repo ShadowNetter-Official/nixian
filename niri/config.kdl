@@ -2,6 +2,9 @@
 // Niri config introduction: https://niri-wm.github.io/niri/Configuration:-Introduction
 
 // Niri config input: https://niri-wm.github.io/niri/Configuration:-Input
+
+include "~/.config/niri/colors.kdl"
+
 input {
     keyboard {
         xkb {
@@ -67,11 +70,11 @@ layout {
         // - CSS-like notation: "rgb(255, 127, 0)", rgba(), hsl() and a few others.
 
         // Color of the ring on the active monitor.
-        active-color "#7fc8ff"
+        // active-color "#7fc8ff"
 
         // The focus ring only draws around the active window, so the only place
         // where you can see its inactive-color is on other monitors.
-        inactive-color "#505050"
+        // inactive-color "#505050"
 
         // active-gradient from="#80c8ff" to="#c7ff7f" angle=45
 
@@ -116,6 +119,7 @@ spawn-at-startup "waybar"
 // shell autostart
 spawn-sh-at-startup "batsignal -b"
 spawn-sh-at-startup "awww-daemon"
+spawn-sh-at-startup "bash $HOME/.config/theme_changer/restore_theme.sh"
 
 hotkey-overlay {
     // Uncomment this line to disable the "Important Hotkeys" pop-up at startup.
@@ -159,7 +163,9 @@ binds {
 
     Mod+Return hotkey-overlay-title="Open a Terminal: kitty" { spawn "kitty" "-1"; }
 
-    Mod+Space hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
+    Mod+Shift+T hotkey-overlay-title="Change theme" { spawn-sh "bash $HOME/.config/theme_changer/dmenu_theme_changer.sh";  }
+
+    Mod+Space hotkey-overlay-title="Run an Application: dmenu desktop" { spawn "j4-dmenu-desktop" "-d" "dmenu_custom dmenu-wl"; }
 
     // Use spawn-sh to run a shell command. Do this if you need pipes, multiple commands, etc.
     // Note: the entire command goes as a single argument. It's passed verbatim to `sh -c`.

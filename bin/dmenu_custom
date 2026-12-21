@@ -2,10 +2,10 @@
 
 dmenu_command="$1"
 
-font="JetBrainsMono Nerd Font:size=22"
+font="JetBrainsMono Nerd Font"
 prompt=""
 
-source "$dmenu_colors_source"
+source "$HOME/.config/theme_changer/dmenu/dmenu.sh"
 
 $dmenu_command \
     -p "$prompt" \
