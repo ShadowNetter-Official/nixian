@@ -15,6 +15,7 @@ elif [ "$theme" = "wallpaper" ]; then
   pkill waybar
   nohup waybar > /dev/null 2>&1 &
   cp $HOME/.config/matugen/output/niri.kdl $HOME/.config/niri/colors.kdl
+  cp $HOME/.config/matugen/output/dunstrc $HOME/.config/dunst/dunstrc
 else
   cp "$theme_changer_path"/themes/"$theme"/kitty.conf $HOME/.config/kitty/colors.conf
   cp "$theme_changer_path"/themes/"$theme"/waybar.css $HOME/.config/waybar/colors.css
@@ -22,6 +23,9 @@ else
   pkill waybar
   nohup waybar > /dev/null 2>&1 &
   cp "$theme_changer_path"/themes/"$theme"/niri.kdl $HOME/.config/niri/colors.kdl
+  cp "$theme_changer_path"/themes/"$theme"/dunstrc $HOME/.config/dunst/dunstrc
 fi
+
+echo "$theme" > "$theme_changer_path"/current_theme
 
 echo "done"

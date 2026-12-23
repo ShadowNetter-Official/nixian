@@ -1,3 +1,9 @@
+riced ly
+riced dunst
+installed libnotify-bin with apt
+installed dunst with apt
+installed bottom with nix
+installed grub theme
 installed openssh-server with apt
 installed gum from binary
 installed matugen with nix
@@ -58,14 +64,19 @@ updated .profile, .bashrc, .bash_logout
 
 todo:
 
-install grub theme
+add mpc widget and power menu widget to waybar
+add tabs to kitty
+add mpd + mpc
+make more themes (rose-pine, nord, etc)
+install and configure helix editor
+add highlights + muted to icons on waybar
+fix matugen templates because they look like shit
 install plymouth
 install plymouth theme
+set up mac spoofing on boot
 set up encrypted DNS
 
 test floating window options on bare metal since vm is not working
-fix matuwall (change the colors, don't follow theme so keep it simple)
-ran out of space on the vm, fuck!!
 
 ---
 

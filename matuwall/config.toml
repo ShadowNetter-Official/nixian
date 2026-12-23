@@ -5,7 +5,7 @@ list = ""
 backend = "command"
 
 [backend.command]
-apply = "awww img {path} && echo {path} > $HOME/.config/theme_changer/current_wallpaper"
+apply = "awww img {path}"
 
 [window]
 preview = false
@@ -35,15 +35,15 @@ edge = "fade"
 sort = "name"
 
 [thumbnail]
-width = "169"
-height = "300"
+width = 300
+height = 169
 
 [colors]
 tile = "#ffffff"
-border = "#ffffff"
+border = "#000000"
 
 [hooks]
 on_apply = [
-	"echo wallpaper applied"
+  "/home/debian/.config/matuwall/apply.sh {path}"
 ]
 

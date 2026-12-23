@@ -1,0 +1,24 @@
+[global]
+font = Monospace 20
+scale = 1
+width = 500
+height = (0, 100)
+frame_color = "{{colors.primary.dark.hex}}"
+separator_color = frame
+highlight = "{{colors.primary.dark.hex}}"
+
+[urgency_low]
+background = "{{colors.background.dark.hex}}"
+foreground = "{{colors.on_surface.dark.hex}}"
+script = $HOME/.config/dunst/sound.sh
+
+[urgency_normal]
+background = "{{colors.background.dark.hex}}"
+foreground = "{{colors.on_surface.dark.hex}}"
+script = $HOME/.config/dunst/sound.sh
+
+[urgency_critical]
+background = "{{colors.background.dark.hex}}"
+foreground = "{{colors.on_surface.dark.hex}}"
+frame_color = "{{colors.error_container.dark.hex}}"
+script = $HOME/.config/dunst/sound.sh

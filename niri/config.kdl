@@ -117,6 +117,7 @@ layout {
 spawn-at-startup "waybar"
 
 // shell autostart
+spawn-sh-at-startup "dunst"
 spawn-sh-at-startup "batsignal -b"
 spawn-sh-at-startup "awww-daemon"
 spawn-sh-at-startup "bash $HOME/.config/theme_changer/restore_theme.sh"
