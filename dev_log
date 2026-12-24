@@ -67,6 +67,7 @@ updated .profile, .bashrc, .bash_logout
 
 todo:
 
+add day to day pkgs to install script
 add mpc widget and power menu widget to waybar
 add mpd + mpc
 make more themes (rose-pine, nord, etc)
