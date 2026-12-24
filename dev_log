@@ -65,7 +65,6 @@ updated .profile, .bashrc, .bash_logout
 todo:
 
 add mpc widget and power menu widget to waybar
-add tabs to kitty
 add mpd + mpc
 make more themes (rose-pine, nord, etc)
 install and configure helix editor
