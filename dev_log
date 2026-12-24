@@ -1,3 +1,6 @@
+created installer (wip)
+
+---
 riced ly
 riced dunst
 installed libnotify-bin with apt
@@ -44,11 +47,11 @@ installed mesa-utils with apt
 enabled ly
 installed ly with zig
 installed file with apt
-installed git with nix
+installed git with apt
 installed build-essential libpam0g-dev libxcb-xkb-dev xauth xserver-xorg brightnessctl with apt
 enabled iwd service
 installed iwd with apt
-installed wget with nix
+installed wget with apt
 set dns servers to 1.1.1.1 and 8.8.8.8 in /etc/resolv.conf
 installed nix-search-cli with nix
 added nix-command and flakes to nix experimental features in /etc/nix/nix.conf

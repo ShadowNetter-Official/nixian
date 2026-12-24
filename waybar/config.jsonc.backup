@@ -1,0 +1,96 @@
+{
+	"height": 42,
+	"width": 1280,
+
+	"spacing": 8,
+
+	"modules-left": [
+		"niri/workspaces",
+		"custom/sep",
+		"niri/window"
+	],
+
+	"modules-center": [],
+
+	"modules-right": [
+		"wireplumber",
+		"custom/sep",
+		"disk",
+		"custom/sep",
+		"battery",
+		"custom/sep",
+		"memory",
+		"custom/sep",
+		"cpu",
+		"custom/sep",
+		"network",
+		"custom/sep",
+		"clock"
+	],
+
+	"custom/sep": {
+		"format": "|",
+		"interval": "once",
+		"tooltip": false
+	},
+
+	"niri/workspaces": {
+		"format":"{icon}",
+		"format-window-separator": "",
+		
+		"format-icons": {
+			"active": "",
+			"default": ""
+		}
+	},
+
+	"niri/window": {
+		"format": "{title}",
+		"tooltip": false
+	},
+	
+	"clock": {
+		"format": "{:%H:%M}",
+		"format-alt": "{:%d-%m-%Y}",
+		"tooltip": false
+	},
+	
+	"cpu": {
+		"format": " {usage}%"
+	},
+	
+	"memory": {
+		"format": " {percentage}%" 
+	},
+
+	"battery": {
+		"format": "{icon} {capacity}%",
+		"format-full": "󱟢 {capacity}%",
+		"format-charging": "󰂄 {capacity}%",
+		"format-icons": ["󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂"],
+
+		"bat": "BAT0",
+		"full-at": 97
+	},
+
+	"disk": {
+		"format": " {percentage_used}%"
+	},
+
+	"wireplumber": {
+		"format": "󰕾 {volume}%",
+		"format-muted": "󰸈",
+		"on-click": "pamixer -t",
+		"tooltip": false
+	},
+
+	"network": {
+		"interface": "enp0s3",
+
+		"format-wifi": "󰤨 {essid}",
+		"format-ethernet": "󰈀 ethernet",
+		"format-disconnected": "󰤮 disconnected",
+
+		"tooltip": false
+	}
+}

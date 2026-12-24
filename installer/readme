@@ -1,0 +1,10 @@
+required packages beforehand:
+
+git
+sudo
+
+then:
+
+git clone https://github.com/ShadowNetter-Official/nixian
+cd nixian/install
+bash install.sh
